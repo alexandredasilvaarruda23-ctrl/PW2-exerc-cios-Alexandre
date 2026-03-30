@@ -1,0 +1,10 @@
+Exercícios
+
+1) Serviços web,são protocolos que permitem a interação entre redes e com usuarios.
+
+2) Protocolo web conjunto de regras que permite a comunicaçãotroca de dados e conexão entre computadores e sistemas operacionais
+exemplo:HTTP (Hypertext Tranfer Protocol) Utilizado para transferir dados da internet, como quando um navegador pee um site ao servidor.
+
+3) Backend funciona como um (cérebro) para regra de negócios
+
+4) Arquitetura de um backendé o código que roda noa servidor, que ercebe as requisições dos clientes e contem a lógica para enviar os dados apropriados de volta ao cliente.
